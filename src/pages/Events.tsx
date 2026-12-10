@@ -54,9 +54,9 @@ const IMG = {
 };
 
 const PEOPLE = [
-  { name: "Amit Dubey", photo: "/images/team/amit-dubey.jpg", pos: "50% 15%" },
-  { name: "Mia Rose", photo: "/images/team/mia-rose-greco.jpeg", pos: "50% 20%" },
   { name: "Aziz Ross", photo: "/images/team/aziz-ross.jpeg", pos: "50% 20%" },
+  { name: "Mia Rose", photo: "/images/team/mia-rose-greco.jpeg", pos: "50% 20%" },
+  { name: "Amit Dubey", photo: "/images/team/amit-dubey.jpg", pos: "50% 15%" },
   { name: "Alfredo J. Salvi F", photo: "/images/team/alfredo-salvi.jpg", pos: "50% 12%" },
 ];
 
